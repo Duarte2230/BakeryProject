@@ -1,4 +1,4 @@
-package com.bakery;
+package com.bakery.controllers;
 
 import jakarta.ws.rs.GET;
 import jakarta.ws.rs.Path;
